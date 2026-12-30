@@ -1,14 +1,14 @@
-<img width="100%" alt="Post IT" src="https://capsule-render.vercel.app/api?type=waving&color=0:3f2a1e,50:7a9a5a,100:d4a373&height=200&section=header&text=Post%20IT&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Share%20%C2%B7%20Connect&descSize=18&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="Post IT" src="https://capsule-render.vercel.app/api?type=waving&color=0:3f2a1e,50:7a9a5a,100:d4a373&height=200&section=header&text=Post%20IT&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Share%20%C2%B7%20Connect&descSize=18&descAlignY=55" />
 
 <div align="center">
-
-<img src="client/src/Images/Logo-big.png" width="220" alt="Post IT logo" />
-
+<p><img src="client/src/Images/Logo-big.png" width="220" alt="Post IT logo" /></p>
+<p>
 <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 <img alt="Redux Toolkit" src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
 <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
 <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+</p>
 
 <p><i>A small social app where users sign up, log in and share posts. Built with the MERN stack.</i></p>
 
